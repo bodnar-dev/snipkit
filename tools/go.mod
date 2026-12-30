@@ -447,3 +447,5 @@ require (
 	sigs.k8s.io/yaml v1.4.0 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.4.0 // indirect
 )
+
+replace golang.org/x/crypto v0.26.0 => patch.socket.dev/gopatch/01f234bd-cfba-4ab6-a3d1-14c56d8d444a v0.26.0-socketpatch.1
